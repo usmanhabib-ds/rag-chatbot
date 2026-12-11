@@ -1,0 +1,16 @@
+SMIT Data Science Program - Sample Handbook
+
+About the program
+The Data Science program at SMIT runs for 6 months. Students learn Python, SQL, data analysis with pandas, data visualization with matplotlib and seaborn, and basic machine learning with scikit-learn.
+
+Attendance policy
+Students must maintain at least 75 percent attendance. Students below this threshold may not be allowed to appear in the final assessment.
+
+Assignments
+Every module has one assignment. Assignments must be submitted on the student portal before the deadline. Late submissions are not accepted unless approved by the instructor.
+
+Final project
+Each student must complete a real-world project and upload it to GitHub. The project is evaluated on problem definition, code quality, documentation, and presentation.
+
+Certificate
+A certificate is awarded after successful completion of all modules and the final project.
